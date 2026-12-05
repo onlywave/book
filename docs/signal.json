@@ -1,15 +1,15 @@
 {
- "generated_utc": "2026-12-04 15:17 UTC",
+ "generated_utc": "2026-12-05 15:54 UTC",
  "l3": {
   "on": true,
-  "dd_shadow": -0.0878,
+  "dd_shadow": -0.0866,
   "trail": 0.15,
   "rearm": 0.09,
   "label": "ON"
  },
  "backtest": {
   "cagr": 20.6,
-  "sharpe": 1.47,
+  "sharpe": 1.48,
   "maxdd": -18.0,
   "start": "2018-11-09",
   "years": 8.1
@@ -19,24 +19,24 @@
    "role": "timato",
    "signal": "FLAT",
    "window": 17,
-   "ma": 59283.44462316176,
-   "price": 51109.4296875,
+   "ma": 57719.36190257353,
+   "price": 42149.0,
    "size_l2": 0.518,
    "weight": 0.25,
    "target_frac": 0.0,
-   "asof": "2026-12-04",
+   "asof": "2026-12-05",
    "binance": "BTCUSDT"
   },
   "ETH": {
    "role": "timato",
    "signal": "FLAT",
    "window": 18,
-   "ma": 1680.2102932400173,
-   "price": 1560.68994140625,
+   "ma": 1641.9880235460068,
+   "price": 1283.300048828125,
    "size_l2": 0.525,
    "weight": 0.25,
    "target_frac": 0.0,
-   "asof": "2026-12-04",
+   "asof": "2026-12-05",
    "binance": "ETHUSDT"
   },
   "SPX": {
@@ -44,7 +44,7 @@
    "signal": "HOLD",
    "window": null,
    "ma": null,
-   "price": 7328.81005859375,
+   "price": 7297.06982421875,
    "size_l2": 0.981,
    "weight": 0.25,
    "target_frac": 0.2453,
@@ -56,7 +56,7 @@
    "signal": "HOLD",
    "window": null,
    "ma": null,
-   "price": 3742.10009765625,
+   "price": 3783.300048828125,
    "size_l2": 0.796,
    "weight": 0.25,
    "target_frac": 0.1989,
@@ -1751,7 +1751,7 @@
   ],
   [
    "2026-12-06",
-   4.5441
+   4.5497
   ]
  ],
  "monthly": {
@@ -1881,7 +1881,7 @@
     "9": 1.0,
     "10": -4.5,
     "11": -2.3,
-    "12": 0.4
+    "12": 0.5
    }
   },
   "annual": {
@@ -1893,7 +1893,7 @@
    "2023": 17.9,
    "2024": 28.6,
    "2025": 20.6,
-   "2026": 5.2
+   "2026": 5.4
   },
   "stats": {
    "win_months": 56,
@@ -1908,7 +1908,7 @@
    "tot_growth": 4.5,
    "avg_win_m": 4.2,
    "avg_loss_m": -2.3,
-   "cur_dd": -8.8
+   "cur_dd": -8.7
   }
  },
  "attribution": {
@@ -1916,7 +1916,7 @@
    "BTC": 35.9,
    "ETH": 30.9,
    "SPX": 15.7,
-   "XAU": 17.4
+   "XAU": 17.5
   },
   "yearly": [
    {
@@ -1979,8 +1979,8 @@
     "year": 2026,
     "BTC": 4.0,
     "ETH": 4.6,
-    "SPX": 1.9,
-    "XAU": -4.4
+    "SPX": 1.8,
+    "XAU": -4.1
    }
   ]
  }
