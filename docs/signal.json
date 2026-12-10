@@ -1,15 +1,15 @@
 {
- "generated_utc": "2026-12-09 21:37 UTC",
+ "generated_utc": "2026-12-10 23:26 UTC",
  "l3": {
   "on": true,
-  "dd_shadow": -0.0841,
+  "dd_shadow": -0.0985,
   "trail": 0.15,
   "rearm": 0.09,
   "label": "ON"
  },
  "backtest": {
-  "cagr": 20.6,
-  "sharpe": 1.48,
+  "cagr": 20.4,
+  "sharpe": 1.46,
   "maxdd": -18.0,
   "start": "2018-11-09",
   "years": 8.1
@@ -18,25 +18,25 @@
   "BTC": {
    "role": "timato",
    "signal": "FLAT",
-   "window": 17,
-   "ma": 54792.358915441175,
-   "price": 50218.51171875,
-   "size_l2": 0.337,
+   "window": 37,
+   "ma": 61834.52956081081,
+   "price": 47152.359375,
+   "size_l2": 0.316,
    "weight": 0.25,
    "target_frac": 0.0,
-   "asof": "2026-12-09",
+   "asof": "2026-12-10",
    "binance": "BTCUSDT"
   },
   "ETH": {
    "role": "timato",
    "signal": "FLAT",
    "window": 18,
-   "ma": 1587.8510199652778,
-   "price": 1510.3199462890625,
-   "size_l2": 0.38,
+   "ma": 1572.8955485026042,
+   "price": 1452.5899658203125,
+   "size_l2": 0.357,
    "weight": 0.25,
    "target_frac": 0.0,
-   "asof": "2026-12-09",
+   "asof": "2026-12-10",
    "binance": "ETHUSDT"
   },
   "SPX": {
@@ -44,11 +44,11 @@
    "signal": "HOLD",
    "window": null,
    "ma": null,
-   "price": 7258.06982421875,
-   "size_l2": 0.993,
+   "price": 7046.56982421875,
+   "size_l2": 1.0,
    "weight": 0.25,
-   "target_frac": 0.2484,
-   "asof": "2026-12-09",
+   "target_frac": 0.25,
+   "asof": "2026-12-10",
    "binance": null
   },
   "XAU": {
@@ -56,11 +56,11 @@
    "signal": "HOLD",
    "window": null,
    "ma": null,
-   "price": 3859.10009765625,
-   "size_l2": 0.858,
+   "price": 3704.60009765625,
+   "size_l2": 0.877,
    "weight": 0.25,
-   "target_frac": 0.2146,
-   "asof": "2026-12-09",
+   "target_frac": 0.2193,
+   "asof": "2026-12-10",
    "binance": null
   }
  },
@@ -1755,7 +1755,7 @@
   ],
   [
    "2026-12-13",
-   4.5621
+   4.4905
   ]
  ],
  "monthly": {
@@ -1885,7 +1885,7 @@
     "9": 1.0,
     "10": -4.5,
     "11": -2.3,
-    "12": 0.8
+    "12": -0.8
    }
   },
   "annual": {
@@ -1897,30 +1897,30 @@
    "2023": 17.9,
    "2024": 28.6,
    "2025": 20.6,
-   "2026": 5.7
+   "2026": 4.0
   },
   "stats": {
-   "win_months": 56,
+   "win_months": 55,
    "tot_months": 98,
-   "win_rate": 57,
+   "win_rate": 56,
    "best_month": 16.8,
    "worst_month": -6.3,
    "best_year": 63.1,
    "worst_year": -9.5,
    "pos_years": 7,
    "neg_years": 2,
-   "tot_growth": 4.6,
-   "avg_win_m": 4.2,
-   "avg_loss_m": -2.3,
-   "cur_dd": -8.4
+   "tot_growth": 4.5,
+   "avg_win_m": 4.3,
+   "avg_loss_m": -2.2,
+   "cur_dd": -9.9
   }
  },
  "attribution": {
   "total": {
-   "BTC": 35.9,
-   "ETH": 30.9,
-   "SPX": 15.6,
-   "XAU": 17.7
+   "BTC": 36.2,
+   "ETH": 31.2,
+   "SPX": 15.3,
+   "XAU": 17.4
   },
   "yearly": [
    {
@@ -1983,8 +1983,8 @@
     "year": 2026,
     "BTC": 4.0,
     "ETH": 4.6,
-    "SPX": 1.7,
-    "XAU": -3.7
+    "SPX": 1.0,
+    "XAU": -4.6
    }
   ]
  }
