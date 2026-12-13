@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-12 22:40 UTC",
+ "generated_utc": "2026-12-13 22:10 UTC",
  "l3": {
   "on": true,
   "dd_shadow": -0.0959,
@@ -19,24 +19,24 @@
    "role": "timato",
    "signal": "FLAT",
    "window": 37,
-   "ma": 60168.72445101351,
-   "price": 48057.91015625,
+   "ma": 59400.97022804054,
+   "price": 47795.87109375,
    "size_l2": 0.309,
    "weight": 0.25,
    "target_frac": 0.0,
-   "asof": "2026-12-12",
+   "asof": "2026-12-13",
    "binance": "BTCUSDT"
   },
   "ETH": {
    "role": "timato",
    "signal": "FLAT",
    "window": 38,
-   "ma": 1737.7241178813733,
-   "price": 1469.0,
+   "ma": 1717.3664904142681,
+   "price": 1472.1800537109375,
    "size_l2": 0.378,
    "weight": 0.25,
    "target_frac": 0.0,
-   "asof": "2026-12-12",
+   "asof": "2026-12-13",
    "binance": "ETHUSDT"
   },
   "SPX": {
