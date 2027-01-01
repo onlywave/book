@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-31 14:51 UTC",
+ "generated_utc": "2027-01-01 15:18 UTC",
  "l3": {
   "on": true,
-  "dd_shadow": -0.0986,
+  "dd_shadow": -0.0984,
   "trail": 0.15,
   "rearm": 0.09,
   "label": "ON"
@@ -19,24 +19,24 @@
    "role": "timato",
    "signal": "FLAT",
    "window": 63,
-   "ma": 58245.89415922619,
-   "price": 50538.12890625,
+   "ma": 57779.71409970238,
+   "price": 49043.80859375,
    "size_l2": 0.566,
    "weight": 0.25,
    "target_frac": 0.0,
-   "asof": "2026-12-31",
+   "asof": "2027-01-01",
    "binance": "BTCUSDT"
   },
   "ETH": {
    "role": "timato",
    "signal": "LONG",
    "window": 44,
-   "ma": 1559.1482044566762,
-   "price": 1629.0799560546875,
+   "ma": 1554.8152549050071,
+   "price": 1615.5699462890625,
    "size_l2": 0.531,
    "weight": 0.25,
    "target_frac": 0.1327,
-   "asof": "2026-12-31",
+   "asof": "2027-01-01",
    "binance": "ETHUSDT"
   },
   "SPX": {
@@ -44,7 +44,7 @@
    "signal": "HOLD",
    "window": null,
    "ma": null,
-   "price": 7286.60009765625,
+   "price": 7265.60986328125,
    "size_l2": 1.0,
    "weight": 0.25,
    "target_frac": 0.25,
@@ -56,7 +56,7 @@
    "signal": "HOLD",
    "window": null,
    "ma": null,
-   "price": 3583.60009765625,
+   "price": 3596.699951171875,
    "size_l2": 1.0,
    "weight": 0.25,
    "target_frac": 0.25,
@@ -1767,7 +1767,7 @@
   ],
   [
    "2027-01-03",
-   4.4902
+   4.4912
   ]
  ],
  "monthly": {
@@ -1924,7 +1924,7 @@
    "tot_growth": 4.5,
    "avg_win_m": 4.3,
    "avg_loss_m": -2.2,
-   "cur_dd": -9.9
+   "cur_dd": -9.8
   }
  },
  "attribution": {
@@ -1996,7 +1996,7 @@
     "BTC": 4.0,
     "ETH": 4.6,
     "SPX": 1.8,
-    "XAU": -5.4
+    "XAU": -5.3
    }
   ]
  }
